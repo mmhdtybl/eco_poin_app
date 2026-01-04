@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": "C001",
+      "name": "Maman",
+      "email": "maman@mail.com",
+      "profile_image_url": "https://i.pravatar.cc/150?u=maman",
+      "total_balance": 150000.0,
+      "total_trash_weight": 45.5,
+      "qr_code_id": "QR-MAMAN-123"
+    },
+    {
+      "id": "C002",
+      "name": "Mariana",
+      "email": "mariana@mail.com",
+      "profile_image_url": "https://i.pravatar.cc/150?u=mariana",
+      "total_balance": 85000.0,
+      "total_trash_weight": 12.0,
+      "qr_code_id": "QR-MARIANA-456"
+    }
+  ]
+}

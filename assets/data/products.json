@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": "P001",
+      "name": "Maggot Kering Premium",
+      "description": "Pakan ternak tinggi protein.",
+      "price": 25000.0,
+      "unit": "100gr",
+      "image_url": "https://example.com/maggot.jpg"
+    },
+    {
+      "id": "P002",
+      "name": "Pupuk Organik Cair",
+      "description": "Penyubur tanaman serbaguna.",
+      "price": 15000.0,
+      "unit": "Botol 500ml",
+      "image_url": "https://example.com/pupuk.jpg"
+    }
+  ]
+}
